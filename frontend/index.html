@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050608" />
+    <meta
+      name="description"
+      content="GraphNet — Graph Neural Network based fraud ring detection in financial networks."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <title>GraphNet — Fraud Ring Detection</title>
+    <style>
+      html, body, #root { background: #050608; height: 100%; }
+      body { margin: 0; overscroll-behavior-y: none; }
+      /* Initial loader so user never sees blank before JS load */
+      #boot {
+        position: fixed; inset: 0; background: #050608;
+        display: flex; align-items: center; justify-content: center;
+        font-family: Inter, system-ui, sans-serif; color: #5ad3e6;
+        font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase;
+        z-index: 9999;
+      }
+      #boot::after {
+        content: ""; width: 8px; height: 8px; border-radius: 50%;
+        background: #5ad3e6; margin-left: 14px;
+        box-shadow: 0 0 12px #5ad3e6; animation: pulse 1.4s ease-in-out infinite;
+      }
+      @keyframes pulse { 0%, 100% { opacity: 0.3; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.15); } }
+    </style>
+  </head>
+  <body>
+    <div id="boot">Initializing Network</div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
